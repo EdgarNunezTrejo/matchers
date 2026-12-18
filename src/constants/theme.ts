@@ -39,6 +39,51 @@ export const Colors = {
       default: '#e5e8ef',
       opacity: 0.08,
     },
+    // Stitch "Matchers" roles (surface-container-*, primary, secondary, ...)
+    surface: {
+      dim: '#cbdbf5',
+      bright: '#f8f9ff',
+      containerLowest: '#ffffff',
+      containerLow: '#eff4ff',
+      container: '#e5eeff',
+      containerHigh: '#dce9ff',
+      containerHighest: '#d3e4fe',
+    },
+    primary: {
+      default: '#3b309e',
+      onDefault: '#ffffff',
+      container: '#534ab7',
+      onContainer: '#d1ccff',
+      fixed: '#e3dfff',
+      fixedDim: '#c5c0ff',
+      inverse: '#c5c0ff',
+    },
+    secondary: {
+      default: '#006c49',
+      onDefault: '#ffffff',
+      container: '#6cf8bb',
+      onContainer: '#00714d',
+    },
+    tertiary: {
+      default: '#5f3a00',
+      onDefault: '#ffffff',
+      container: '#7f4f00',
+      onContainer: '#ffc784',
+    },
+    error: {
+      default: '#ba1a1a',
+      onDefault: '#ffffff',
+      container: '#ffdad6',
+      onContainer: '#93000a',
+    },
+    outline: {
+      default: '#787584',
+      variant: '#c8c4d5',
+    },
+    match: {
+      yellowCard: '#FFB000',
+      redCard: '#ba1a1a',
+    },
     toast: {
       success: '#4ade80',
       error: '#f87171', 
@@ -81,6 +126,51 @@ export const Colors = {
     divider: {
       default: '#373943',
       opacity: 0.12,
+    },
+    // Stitch "Matchers Nightfall" roles (surface-container-*, primary, secondary, ...)
+    surface: {
+      dim: '#11131c',
+      bright: '#373943',
+      containerLowest: '#0c0e17',
+      containerLow: '#191b24',
+      container: '#1d1f29',
+      containerHigh: '#282933',
+      containerHighest: '#32343e',
+    },
+    primary: {
+      default: '#c5c0ff',
+      onDefault: '#28188c',
+      container: '#534ab7',
+      onContainer: '#d1ccff',
+      fixed: '#e3dfff',
+      fixedDim: '#c5c0ff',
+      inverse: '#584fbc',
+    },
+    secondary: {
+      default: '#c3c5dc',
+      onDefault: '#2c2f41',
+      container: '#434659',
+      onContainer: '#b2b4ca',
+    },
+    tertiary: {
+      default: '#c1c5df',
+      onDefault: '#2b2f44',
+      container: '#54596f',
+      onContainer: '#ccd0eb',
+    },
+    error: {
+      default: '#ffb4ab',
+      onDefault: '#690005',
+      container: '#93000a',
+      onContainer: '#ffdad6',
+    },
+    outline: {
+      default: '#928f9e',
+      variant: '#474553',
+    },
+    match: {
+      yellowCard: '#FFB000',
+      redCard: '#ffb4ab',
     },
     toast: {
       success: '#4ade80',

@@ -14,12 +14,13 @@ type CustomTextProps = {
     | "labelSm",
     color?: string;
     style?: StyleProp<TextStyle>;
+    numberOfLines?: number;
 }
 
-const Text: React.FC<CustomTextProps> = ({ children, variant = "bodyMd", style, color }) => {
+const Text: React.FC<CustomTextProps> = ({ children, variant = "bodyMd", style, color, numberOfLines }) => {
     const theme = useTheme();
     return (
-        <RNText style={[Typography[variant], { color: color ? color : theme.text.primary }, style]}>
+        <RNText numberOfLines={numberOfLines} style={[Typography[variant], { color: color ? color : theme.text.primary }, style]}>
             {children}
         </RNText>
     );

@@ -8,9 +8,12 @@
     "@expo-google-fonts/jetbrains-mono": "^0.4.1",
     "@expo/ui": "~57.0.4",
     "@hookform/resolvers": "5.2.2",
+    "@microsoft/signalr": "8.0.7",
     "@react-native-google-signin/google-signin": "^16.1.2",
     "@tanstack/react-query": "^5.101.2",
     "expo": "^57.0.4",
+    "expo-apple-authentication": "~57.0.1",
+    "expo-build-properties": "~57.0.24",
     "expo-checkbox": "~57.0.0",
     "expo-constants": "~57.0.3",
     "expo-dev-client": "~57.0.5",
@@ -42,8 +45,16 @@
     "zustand": "^5.0.14"
   },
   "devDependencies": {
+    "@react-native/jest-preset": "0.86.0",
+    "@testing-library/react-native": "^14.1.0",
+    "@types/jest": "^29.5.14",
     "@types/react": "~19.2.2",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~57.0.2",
+    "jest": "^29.7.0",
+    "jest-expo": "57.0.2",
     "react-native-svg-transformer": "^1.5.3",
+    "test-renderer": "~1.2.0",
     "typescript": "~6.0.3"
   },
   "scripts": {
@@ -60,7 +71,9 @@
     "android:prod": "expo run:android --variant release",
     "android:sync": "cd android && ./gradlew clean && cd ..",
     "web": "expo start --web",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "test": "jest",
+    "test:watch": "jest --watch"
   },
   "private": true
 }

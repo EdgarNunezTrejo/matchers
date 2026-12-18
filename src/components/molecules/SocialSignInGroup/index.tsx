@@ -1,7 +1,7 @@
 import { SocialButton } from "@/components/atoms";
 import { Spacing } from "@/constants/theme";
-// import * as AppleAuthentication from 'expo-apple-authentication';
-import { StyleSheet, View } from "react-native";
+import * as AppleAuthentication from 'expo-apple-authentication';
+import { Platform, StyleSheet, View } from "react-native";
 
 type SocialSignInGroupProps = {
     onGoogle: () => void;
@@ -13,7 +13,7 @@ type SocialSignInGroupProps = {
 const SocialSignInGroup: React.FC<SocialSignInGroupProps> = ({ onGoogle, onApple, loadingGoogleAuth, loadingAppleAuth }) => {
     return (
         <View style={style.container}>
-            {/* {Platform.OS === "ios" && (
+            {Platform.OS === "ios" && (
                 <AppleAuthentication.AppleAuthenticationButton
                     buttonType={AppleAuthentication.AppleAuthenticationButtonType.SIGN_IN}
                     buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
@@ -21,7 +21,7 @@ const SocialSignInGroup: React.FC<SocialSignInGroupProps> = ({ onGoogle, onApple
                     style={{ height: 58 }}
                     onPress={onApple}
                 />
-            )} */}
+            )}
             <SocialButton variant="google" onPress={onGoogle} loading={loadingGoogleAuth} />
         </View>
     );

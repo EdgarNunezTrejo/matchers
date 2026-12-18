@@ -8,8 +8,9 @@
     "scheme": "matchters",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "bundleIdentifier": "com.eddnunez.matchters"
-      
+      "bundleIdentifier": "com.eddnunez.matchters",
+      "usesAppleSignIn": true,
+      "appleTeamId": "HXWB33LK7Z"
     },
     "android": {
       "adaptiveIcon": {
@@ -33,6 +34,14 @@
           "backgroundColor": "#534AB7",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 116
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "developmentTarget": "15.0"
+          }
         }
       ]
     ],

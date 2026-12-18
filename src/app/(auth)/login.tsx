@@ -16,6 +16,7 @@ const Login = () => {
     const { control, formState: { errors }, trigger, getValues } = useForm<LoginValues>(
         {
             resolver: zodResolver(loginSchema),
+            defaultValues: { email: '', password: '' },
             mode: 'onBlur',
         }
     );

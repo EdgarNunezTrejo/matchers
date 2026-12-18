@@ -20,7 +20,7 @@ type CustomTextProps = {
 const Link: React.FC<CustomTextProps> = ({ children, variant = "bodyMd", style, color, onPress }) => {
     const theme = useTheme();
     return (
-        <TouchableOpacity onPress={onPress}>
+        <TouchableOpacity onPress={onPress} accessibilityRole="link">
             <RNText style={[Typography[variant], { color: color ? color : theme.text.accent, textDecorationLine: 'underline' }, style]}>
                 {children}
             </RNText>

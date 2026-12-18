@@ -14,7 +14,7 @@ type ButtonProps = {
 const Button: React.FC<ButtonProps> = ({ loading, variant = "primary", leftIcon: LeftIcon, children, onPress }) => {
     const theme = useTheme();
     return (
-        <TouchableOpacity onPress={onPress} style={[style.button, ...(variant !== "outline" ? [{ backgroundColor: theme.button[variant] }] : [{ backgroundColor: theme.background.primary, borderWidth: 1, borderColor: theme.border.focus }])]}>
+        <TouchableOpacity onPress={onPress} accessibilityRole="button" accessibilityState={{ busy: !!loading }} style={[style.button, ...(variant !== "outline" ? [{ backgroundColor: theme.button[variant] }] : [{ backgroundColor: theme.background.primary, borderWidth: 1, borderColor: theme.border.focus }])]}>
             {LeftIcon && <LeftIcon />}
             {typeof children === 'string' ?
                 <Text variant='bodyLg'>{children}</Text> : children

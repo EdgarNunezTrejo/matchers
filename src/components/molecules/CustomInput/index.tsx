@@ -35,7 +35,11 @@ const CustomInput: React.FC<TextInputProps & CustomInputProps> = ({
     const showPasswordIcon = () => {
         if (isPassword) {
             return (
-                <Pressable onPress={handleShowPassword}>
+                <Pressable
+                    onPress={handleShowPassword}
+                    accessibilityRole="button"
+                    accessibilityLabel={showPassword ? "Hide password" : "Show password"}
+                >
                     {showPassword ?
                         <EyeHide width={20} height={20} color={theme.text.primary} />
                         :
@@ -59,6 +63,7 @@ const CustomInput: React.FC<TextInputProps & CustomInputProps> = ({
             <View style={[style.inputContainer, { backgroundColor: theme.background.secondary }]}>
                 {LeftIcon && <LeftIcon />}
                 <TextInput
+                    accessibilityLabel={label}
                     inputMode={inputMode}
                     placeholder={placeholder}
                     style={[style.input, { color: theme.text.primary }]}

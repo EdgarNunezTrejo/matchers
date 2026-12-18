@@ -18,7 +18,7 @@ const SocialButton: React.FC<ButtonProps> = ({ variant = "google", onPress, load
     const text = { "google": "Google", "apple": "Apple" };
     const scheme = useColorScheme();
     return (
-        <TouchableOpacity onPress={onPress} style={[style.button, { backgroundColor: theme.background.primary, borderColor: theme.border.default, borderWidth: 1 }]}>
+        <TouchableOpacity onPress={onPress} accessibilityRole="button" accessibilityState={{ busy: !!loading }} style={[style.button, { backgroundColor: theme.background.primary, borderColor: theme.border.default, borderWidth: 1 }]}>
             <Icon width={20} height={20} color={scheme === "light" ? "#000000" : "#ffffff"} />
             <Text variant='bodyLg' color={theme.text.primary}>{text[variant]}</Text>
             {loading && <ActivityIndicator />}
